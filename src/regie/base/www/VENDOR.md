@@ -2,7 +2,7 @@
 
 | file | project | version | sha256 |
 |---|---|---|---|
-| `easy-floorplan-card.js` | [nicosandller/easy-floorplan](https://github.com/nicosandller/easy-floorplan) (MIT) | **v1.6.1** (2026-09-02) | `704f168adc4c9a16d41aee810676909f4d961b90c5352b3ad38cfedf2d806630` |
+| `easy-floorplan-card.js` | [nicosandller/easy-floorplan](https://github.com/nicosandller/easy-floorplan) (MIT) | **v3.4.0** (2026-12-09) | `0c5906aa022168bf44dd7af6670ecc0218a5fa22a571af0130d88a246eb5e872` |
 
 The card the Plan tab is drawn with (`floorplan.py`). It is carried by the
 product, not fetched at converge and never through a store: a house renders
