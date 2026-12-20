@@ -93,7 +93,7 @@ def test_a_converged_brain_is_green(witness, rendered_fresh, converged):
     for name in ("brain", "files", "config", "references", "repairs", "ghosts", "mesh", "things"):
         assert name in names, text
     assert "  = files: up has nothing to do" in text
-    assert "= brain: RUNNING, Home Assistant 2026.8.3 — the version this release" in text
+    assert "= brain: RUNNING, Home Assistant 2026.12.3 — the version this release" in text
     assert "= unit home-assistant: active since 2026-09-06 10:21:54 UTC — " in text
     assert "= ghosts: none" in text
     assert "= log: clean since the start" in text

@@ -1,5 +1,25 @@
 # Changelog
 
+## 0.47.2 — Home Assistant 2026.12.3, le serveur Matter 1.6.2 (2026-12-20)
+
+**Une montée de version de sécurité.** Home Assistant 2026.8.3 tombe sous
+l'avis orjson (critique, corrigé en 2026.12.2) : le docteur de la maison le
+lisait en rouge (`repairs: 1 open`), et la flotte stricte arrêtait chaque
+converge du cerveau après l'`apply`. Le profil `ct` passe à **2026.12.3**.
+
+**Le serveur Matter suit le client que Home Assistant épingle** (la règle du
+profil) : 2026.12 porte `matter-python-client` 1.6.1, donc la ligne 1.6 et
+son dernier correctif, **matterjs-server 1.6.2** (depuis 1.3.3). Une maison ne
+peut pas surcharger `matter_server` seule (le schéma ne l'ouvre pas), d'où
+cette version plutôt qu'un `pins:` de maison.
+
+**Lu à la source avant de couper :** les membres de `default_config` sont les
+mêmes vingt et un en 2026.8.3 et 2026.12.3 (la liste écrite de `base.yml`
+tient) ; l'API dont l'oreille a besoin (`subscribe_events`,
+`EventType.NODE_EVENT`, `adapter.matter_client`) est inchangée ; le plafond de
+huit pressions de `components/matter/event.py` est toujours là, l'oreille
+garde sa raison d'être.
+
 ## 0.47.1 — le docteur lit le chemin du déclencheur (2026-09-28)
 
 **Le premier converge de 0.47 : la maison posée, le docteur rouge.** Sa

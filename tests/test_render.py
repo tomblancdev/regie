@@ -329,7 +329,7 @@ def test_a_house_without_my_renders_default_config_written_out(house_with, secre
 
 def test_the_matter_pack_renders_the_server_unit_and_the_brain_waits_for_it(rendered):
     unit = (rendered / "units/matter-server.container").read_text(encoding="utf-8")
-    assert "Image=ghcr.io/matter-js/matterjs-server:1.3.3" in unit
+    assert "Image=ghcr.io/matter-js/matterjs-server:1.6.2" in unit
     assert "Network=host" in unit and "Volume=/srv/home/matter-server:/data:Z" in unit
     assert "Environment=LISTEN_ADDRESS=127.0.0.1" in unit
     brain = (rendered / "units/home-assistant.container").read_text(encoding="utf-8")

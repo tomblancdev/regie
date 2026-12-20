@@ -229,7 +229,7 @@ the palette's value was written down on the brain for eleven rolls before the
 repo). Same idea, same rule — it goes when the rewrite is trusted.
 
 The profile pins the versions this release was tested against
-(Home Assistant 2026.8.3, Mosquitto 2.0.22, Zigbee2MQTT 2.13.0); a house may
+(Home Assistant 2026.12.3, Mosquitto 2.0.22, Zigbee2MQTT 2.13.0); a house may
 override them under `pins:` and `doctor` says so. A bump of the product
 is a tag; a schema change ships a `migrate` and a line in the
 [changelog](CHANGELOG.md).

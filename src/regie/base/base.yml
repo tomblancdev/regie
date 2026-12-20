@@ -55,7 +55,7 @@ templates:
   - { src: zigbee2mqtt/groups.yaml.j2, dst: "zigbee2mqtt/{{ coordinator.id }}/groups.yaml", each: coordinators }
   - { src: zigbee2mqtt/secret.yaml.j2, dst: "zigbee2mqtt/{{ coordinator.id }}/secret.yaml", each: coordinators, mode: "0600" }
 
-# What `default_config:` loads (Home Assistant 2026.8.3 - the default_config
+# What `default_config:` loads (Home Assistant 2026.12.3 - the default_config
 # manifest's dependencies, read at the source). A house that keeps `my`
 # (house.my: true, the default) renders the one line `default_config:`; a
 # house that wants ITS OWN DOOR as the OAuth callback (house.my: false)

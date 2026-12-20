@@ -107,7 +107,7 @@ class FakeHA(HomeAssistant):
         self.palette_rules: dict | None = None
         self.palette_rules_seed: dict | None = None
         self.palette_file_rules: dict | None = None
-        self.version = "2026.8.3"  # what /api/config says
+        self.version = "2026.12.3"  # what /api/config says
         self.config_result = "valid"  # what check_config says
         self.issues: list[dict] = []  # the repairs the brain opened
         self.syslog: list[dict] = []  # system_log/list
